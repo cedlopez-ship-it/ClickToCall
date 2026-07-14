@@ -11,7 +11,17 @@ const secondCallTimer = document.querySelector('#secondCallNotification #call-ti
 const profileDropDown = document.getElementById("myDropdown");
 const profileOnline = document.querySelector(".dropbtn #availability");
 
-let service_app_token = 'NTRjNTBjZGEtOGM5ZC00NjVjLWIzNDctOTZmZWIzOGZkYzA5ZjFjN2U5MzAtMDRk_P0A1_13ab0633-3ac9-4201-86fb-b00be6f71b9c'; // Add the service app account token here
+let service_app_token = '';
+
+function getServiceToken(){
+    const e = document.getElementById("serviceToken");
+
+    if(e){
+        return e.value.trim();
+    }
+
+    return service_app_token;
+}
 // const refresh_token = '';
 
 class callNotificationElement {
